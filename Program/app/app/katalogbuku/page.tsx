@@ -36,7 +36,14 @@ export default function page() {
         <option value="tersedia">Tersedia</option>
         <option value="dipinjam">Dipinjam Semua</option>
       </select>
-    
+    <div>
+        <div>
+          <div>
+            <img src="gambar.jpg" alt="Pemrograman Web dengan Next.js" />
+          </div>
+          <h2>Pemrograman Web dengan Next.js</h2>
+        </div>
+      </div>
 
 
       </div>
