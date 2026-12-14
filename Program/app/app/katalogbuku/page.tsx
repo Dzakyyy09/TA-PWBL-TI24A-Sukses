@@ -1,4 +1,5 @@
 import React from 'react'
+import Image from 'next/image'
 
 export default function page() {
   return (
@@ -36,18 +37,9 @@ export default function page() {
         <option value="tersedia">Tersedia</option>
         <option value="dipinjam">Dipinjam Semua</option>
       </select>
-    <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-        <div>
-          <div>
-            <img src="/gambar1.jpg" alt="Pemrograman Web dengan Next.js" />
-          </div>
-          <h2>Pemrograman Web dengan Next.js</h2>
-          <div>Teknologi</div>
-          <p>Andi Prasetyo</p>
-          <p>978-602-1234</p>
-          <p>Tersedia: 8 / 10</p>
-        </div>
-      </div>
+     
+  
+
 
 
       </div>
