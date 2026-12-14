@@ -47,7 +47,10 @@ export default function page() {
           <option value="terbaru">Urutkan: Terbaru</option>
           <option value="terlama">Urutkan: Terlama</option>
         </select>
-        <button type="button">
+        <button
+          type="button"
+          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm hover:bg-slate-50"
+        >
           Rentang Tanggal
         </button>
       </div>
