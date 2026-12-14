@@ -9,11 +9,36 @@ export default function page() {
           className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
         />
         <div className="flex flex-wrap items-center gap-2">
-          <button type="button">Semua</button>
-          <button type="button">Dipinjam</button>
-          <button type="button">Selesai</button>
-          <button type="button">Terlambat</button>
-          <button type="button">Diproses</button>
+          <button
+            type="button"
+            className="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-blue-600"
+          >
+            Semua
+          </button>
+          <button
+            type="button"
+            className="rounded-lg px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+          >
+            Dipinjam
+          </button>
+          <button
+            type="button"
+            className="rounded-lg px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+          >
+            Selesai
+          </button>
+          <button
+            type="button"
+            className="rounded-lg px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+          >
+            Terlambat
+          </button>
+          <button
+            type="button"
+            className="rounded-lg px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+          >
+            Diproses
+          </button>
         </div>
       </div>
       
