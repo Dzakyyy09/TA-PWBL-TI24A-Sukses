@@ -5,7 +5,7 @@ export default function page() {
     <div className="p-6">
       <h1 className="text-2xl font-bold">Katalog Buku</h1>
       <p className="text-sm text-gray-500">Daftar koleksi buku perpustakaan</p>
-    <div className="mt-6 flex flex-row items-center justify-between gap-4">
+    <div className="mt-6 flex flex-row items-center justify-start gap-2">
         <input
           type="text"
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
