@@ -138,6 +138,21 @@ export default function page() {
                     </button>
                   </div>
                 </td>
+                <tr>
+                <td>PJM-2026-0481</td>
+                <td>
+                  <div>Siti Rahmawati</div>
+                  <div>21040115</div>
+                </td>
+                <td>Algoritma dan Struktur Data</td>
+                <td>08 Des 2026</td>
+                <td>15 Des 2026</td>
+                <td>Dipinjam</td>
+                <td>
+                  <button type="button">Kembalikan</button>
+                  <button type="button">Detail</button>
+                </td>
+              </tr>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-sm" />
