@@ -100,6 +100,21 @@ export default function page() {
                 <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
                 <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
               </tr>
+              <tr>
+                <td>PJM-2026-0482</td>
+                <td>
+                  <div>Ahmad Fauzi</div>
+                  <div>21040102</div>
+                </td>
+                <td>Pemrograman Web dengan Next.js</td>
+                <td>10 Des 2026</td>
+                <td>17 Des 2026</td>
+                <td>Dipinjam</td>
+                <td>
+                  <button type="button">Kembalikan</button>
+                  <button type="button">Detail</button>
+                </td>
+              </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-sm" />
           </table>
