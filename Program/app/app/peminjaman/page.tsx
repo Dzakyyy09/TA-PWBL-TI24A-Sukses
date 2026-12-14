@@ -53,10 +53,21 @@ export default function page() {
         >
           Rentang Tanggal
         </button>
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Kartu 1: Total Peminjaman */}
+        <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+          <p className="text-xs font-medium text-slate-500">Total Peminjaman</p>
+          <div className="mt-2 flex items-baseline justify-between">
+            <h3 className="text-2xl font-bold text-slate-900">142</h3>
+            <span className="text-xs font-medium text-emerald-600">+12 minggu ini</span>
+          </div>
+        </div>
+
+        {/* Kartu 2: Taruh di sini */}
         <div>
-        <p>Total Peminjaman</p>
-        <h3>142</h3>
-        <span>+12 minggu ini</span>
+          <p>Sedang Dipinjam</p>
+          <h3>38 Buku</h3>
+        </div>
       </div>
       </div>
       
