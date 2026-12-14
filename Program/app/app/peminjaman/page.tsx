@@ -87,21 +87,23 @@ export default function page() {
             </span>
           </div>
         </div>
-        <div>
-        <table>
-          <thead>
-            <tr>
-              <th>ID PINJAM</th>
-              <th>PEMINJAM</th>
-              <th>BUKU</th>
-              <th>TGL PINJAM</th>
-              <th>TGL KEMBALI</th>
-              <th>STATUS</th>
-              <th>AKSI</th>
-            </tr>
-          </thead>
-          <tbody />
-        </table>
+       <div className="mt-6 w-full overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+        <div className="w-full overflow-x-auto">
+          <table className="w-full border-collapse text-left">
+            <thead>
+              <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                <th className="whitespace-nowrap px-4 py-3.5">ID PINJAM</th>
+                <th className="whitespace-nowrap px-4 py-3.5">PEMINJAM</th>
+                <th className="whitespace-nowrap px-4 py-3.5">BUKU</th>
+                <th className="whitespace-nowrap px-4 py-3.5">TGL PINJAM</th>
+                <th className="whitespace-nowrap px-4 py-3.5">TGL KEMBALI</th>
+                <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
+                <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 text-sm" />
+          </table>
+        </div>
       </div>
         
       </div>
