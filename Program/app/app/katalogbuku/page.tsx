@@ -29,7 +29,9 @@ export default function page() {
           <option value="judul-desc">Judul (Z - A)</option>
         </select>
       
-            <select aria-label="Filter status buku">
+            <select aria-label="Filter status buku"
+            className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
+        >
         <option value="semua">Status: Semua</option>
         <option value="tersedia">Tersedia</option>
         <option value="dipinjam">Dipinjam Semua</option>
