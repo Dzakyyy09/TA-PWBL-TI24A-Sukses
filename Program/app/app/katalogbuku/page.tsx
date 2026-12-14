@@ -19,13 +19,16 @@ export default function page() {
           <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Sosial</button>
           <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Sejarah</button>
         </div>
-        <div className="mt-4">
-        <select aria-label="Urutkan buku">
+
+        <select
+          aria-label="Urutkan buku"
+          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
+        >
           <option value="terbaru">Urutkan: Terbaru</option>
           <option value="judul-asc">Judul (A - Z)</option>
           <option value="judul-desc">Judul (Z - A)</option>
         </select>
-      </div>
+    
     
 
 
