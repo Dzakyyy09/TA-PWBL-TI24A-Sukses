@@ -78,6 +78,11 @@ export default function page() {
             </span>
           </div>
         </div>
+        <div>
+          <p>Selesai Hari Ini</p>
+          <h3>15 Buku</h3>
+          <span>Selesai</span>
+        </div>
         
       </div>
       </div>
