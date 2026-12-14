@@ -28,7 +28,12 @@ export default function page() {
           <option value="judul-asc">Judul (A - Z)</option>
           <option value="judul-desc">Judul (Z - A)</option>
         </select>
-    
+      
+            <select aria-label="Filter status buku">
+        <option value="semua">Status: Semua</option>
+        <option value="tersedia">Tersedia</option>
+        <option value="dipinjam">Dipinjam Semua</option>
+      </select>
     
 
 
