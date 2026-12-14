@@ -47,6 +47,9 @@ export default function page() {
           <option value="terbaru">Urutkan: Terbaru</option>
           <option value="terlama">Urutkan: Terlama</option>
         </select>
+        <button type="button">
+          Rentang Tanggal
+        </button>
       </div>
       
   )
