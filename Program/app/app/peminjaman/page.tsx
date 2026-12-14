@@ -40,7 +40,13 @@ export default function page() {
             Diproses
           </button>
         </div>
-        
+        <select
+          aria-label="Urutkan peminjaman"
+          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm outline-none focus:border-blue-500"
+        >
+          <option value="terbaru">Urutkan: Terbaru</option>
+          <option value="terlama">Urutkan: Terlama</option>
+        </select>
       </div>
       
   )
