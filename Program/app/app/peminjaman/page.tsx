@@ -53,7 +53,13 @@ export default function page() {
         >
           Rentang Tanggal
         </button>
+        <div>
+        <p>Total Peminjaman</p>
+        <h3>142</h3>
+        <span>+12 minggu ini</span>
       </div>
+      </div>
+      
       
   )
 }
