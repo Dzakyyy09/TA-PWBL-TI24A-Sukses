@@ -11,6 +11,14 @@ export default function page() {
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
         />
+        <div className="mt-4 flex flex-wrap gap-2">
+        <button type="button">Semua</button>
+        <button type="button">Teknologi</button>
+        <button type="button">Fiksi</button>
+        <button type="button">Sains</button>
+        <button type="button">Sosial</button>
+        <button type="button">Sejarah</button>
+      </div>
       </div>
     </div>
   )
