@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function page() {
   return (
-    <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
+    <div className="mt-6 flex flex-wrap items-center justify-start gap-3">
         <input
           type="text"
           placeholder="Cari nama peminjam, judul buku, atau ID..."
