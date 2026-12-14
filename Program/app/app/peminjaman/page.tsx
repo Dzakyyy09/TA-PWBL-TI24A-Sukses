@@ -87,6 +87,22 @@ export default function page() {
             </span>
           </div>
         </div>
+        <div>
+        <table>
+          <thead>
+            <tr>
+              <th>ID PINJAM</th>
+              <th>PEMINJAM</th>
+              <th>BUKU</th>
+              <th>TGL PINJAM</th>
+              <th>TGL KEMBALI</th>
+              <th>STATUS</th>
+              <th>AKSI</th>
+            </tr>
+          </thead>
+          <tbody />
+        </table>
+      </div>
         
       </div>
       </div>
