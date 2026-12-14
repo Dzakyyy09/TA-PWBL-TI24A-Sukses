@@ -100,19 +100,43 @@ export default function page() {
                 <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
                 <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
               </tr>
-              <tr>
-                <td>PJM-2026-0482</td>
-                <td>
-                  <div>Ahmad Fauzi</div>
-                  <div>21040102</div>
+              <tr className="hover:bg-slate-50/70">
+                <td className="whitespace-nowrap px-4 py-3.5 font-mono text-xs text-slate-500">
+                  PJM-2026-0482
                 </td>
-                <td>Pemrograman Web dengan Next.js</td>
-                <td>10 Des 2026</td>
-                <td>17 Des 2026</td>
-                <td>Dipinjam</td>
-                <td>
-                  <button type="button">Kembalikan</button>
-                  <button type="button">Detail</button>
+                <td className="whitespace-nowrap px-4 py-3.5">
+                  <div className="font-semibold text-slate-900">Ahmad Fauzi</div>
+                  <div className="text-xs text-slate-400">21040102</div>
+                </td>
+                <td className="whitespace-nowrap px-4 py-3.5 font-medium text-slate-900">
+                  Pemrograman Web dengan Next.js
+                </td>
+                <td className="whitespace-nowrap px-4 py-3.5 text-slate-600">
+                  10 Des 2026
+                </td>
+                <td className="whitespace-nowrap px-4 py-3.5 text-slate-600">
+                  17 Des 2026
+                </td>
+                <td className="whitespace-nowrap px-4 py-3.5">
+                  <span className="rounded-full border border-blue-100 bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700">
+                    Dipinjam
+                  </span>
+                </td>
+                <td className="whitespace-nowrap px-4 py-3.5 text-right">
+                  <div className="inline-flex gap-2">
+                    <button
+                      type="button"
+                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                    >
+                      Kembalikan
+                    </button>
+                    <button
+                      type="button"
+                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                    >
+                      Detail
+                    </button>
+                  </div>
                 </td>
               </tr>
             </thead>
