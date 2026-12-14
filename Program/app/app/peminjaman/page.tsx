@@ -78,10 +78,14 @@ export default function page() {
             </span>
           </div>
         </div>
-        <div>
-          <p>Selesai Hari Ini</p>
-          <h3>15 Buku</h3>
-          <span>Selesai</span>
+        <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+          <p className="text-xs font-medium text-slate-500">Selesai Hari Ini</p>
+          <div className="mt-2 flex items-baseline justify-between">
+            <h3 className="text-2xl font-bold text-emerald-600">15 Buku</h3>
+            <span className="rounded-full border border-emerald-100 bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-700">
+              Selesai
+            </span>
+          </div>
         </div>
         
       </div>
