@@ -11,6 +11,9 @@ export default function page() {
           <p className="mt-1 text-sm text-slate-600">
             Kelola koleksi buku, pantau sirkulasi peminjaman, dan cek status ketersediaan hari ini.
           </p>
+          <button className="mt-3 rounded bg-blue-600 px-3 py-1.5 text-sm text-white">
+            Catat Peminjaman
+          </button>
         </div>
       </div>
     </div>
