@@ -16,9 +16,16 @@ export default function page() {
           </button>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-4">
-          <div className="text-sm text-slate-500">Total Koleksi</div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">2,450 Buku</div>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="rounded-xl border border-slate-200 bg-white p-4">
+            <div className="text-sm text-slate-500">Total Koleksi</div>
+            <div className="mt-1 text-2xl font-bold text-slate-900">2,450 Buku</div>
+          </div>
+
+          <div className="rounded-xl border border-slate-200 bg-white p-4">
+            <div className="text-sm text-slate-500">Dipinjam Saat Ini</div>
+            <div className="mt-1 text-2xl font-bold text-slate-900">184 Buku</div>
+          </div>
         </div>
       </div>
     </div>
