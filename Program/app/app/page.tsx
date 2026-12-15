@@ -37,6 +37,8 @@ export default function page() {
             <div className="mt-1 text-2xl font-bold text-slate-900">12 Buku</div>
           </div>
         </div>
+
+        <h2 className="pt-2 text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
       </div>
     </div>
   )
