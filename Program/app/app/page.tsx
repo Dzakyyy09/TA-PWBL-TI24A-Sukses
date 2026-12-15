@@ -31,6 +31,11 @@ export default function page() {
             <div className="text-sm text-slate-500">Anggota Aktif</div>
             <div className="mt-1 text-2xl font-bold text-slate-900">842 Anggota</div>
           </div>
+
+          <div className="rounded-xl border border-slate-200 bg-white p-4">
+            <div className="text-sm text-slate-500">Terlambat Kembali</div>
+            <div className="mt-1 text-2xl font-bold text-slate-900">12 Buku</div>
+          </div>
         </div>
       </div>
     </div>
