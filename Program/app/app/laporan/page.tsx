@@ -21,7 +21,8 @@ export default function page() {
             Cetak PDF
           </button>
         </div>
-        <select aria-label="Jenis laporan">
+        <select aria-label="Jenis laporan" className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700"
+      >
         <option value="semua">Jenis Laporan: Semua Sirkulasi</option>
       </select>
       </div>
