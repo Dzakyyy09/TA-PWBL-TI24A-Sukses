@@ -33,7 +33,14 @@ export default function page() {
       >
         Periode: 1 Des 2026 - 16 Des 2026
       </button>
-        
+        <select
+        aria-label="Format laporan"
+        className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700"
+      >
+        <option value="bulanan">Format: Bulanan</option>
+        <option value="mingguan">Format: Mingguan</option>
+        <option value="tahunan">Format: Tahunan</option>
+      </select>
       </div>
     
     
