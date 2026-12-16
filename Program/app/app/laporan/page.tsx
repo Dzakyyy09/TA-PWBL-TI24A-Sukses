@@ -53,6 +53,12 @@ export default function page() {
       >
         3 Bulan Terakhir
       </button>
+      <button
+        type="button"
+        className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 hover:bg-slate-50"
+      >
+        Tahun Ini
+      </button>
       </div>
     
     
