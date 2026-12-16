@@ -39,6 +39,10 @@ export default function page() {
         </div>
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
+
+        <div className="rounded-xl border border-slate-200 bg-white p-4">
+          <div className="font-semibold text-slate-900">Pemrograman Web Modern</div>
+        </div>
       </div>
     </div>
   )
