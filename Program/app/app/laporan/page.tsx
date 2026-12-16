@@ -41,6 +41,12 @@ export default function page() {
         <option value="mingguan">Format: Mingguan</option>
         <option value="tahunan">Format: Tahunan</option>
       </select>
+      <button
+        type="button"
+        className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 hover:bg-slate-50"
+      >
+        Bulan Ini
+      </button>
       </div>
     
     
