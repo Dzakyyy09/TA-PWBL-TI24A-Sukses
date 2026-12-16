@@ -7,20 +7,23 @@ export default function page() {
         <h1>Laporan</h1>
         <p>Rekapitulasi sirkulasi peminjaman, pengembalian, dan denda perpustakaan</p>
       </div>
-      <div>
+      <div className="flex items-start justify-between">
           <button
             type="button"
             className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
           >
             Ekspor Laporan
           </button>
-          <button
+          <button 
             type="button"
             className="rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
           >
             Cetak PDF
           </button>
         </div>
+        <select aria-label="Jenis laporan">
+        <option value="semua">Jenis Laporan: Semua Sirkulasi</option>
+      </select>
       </div>
     
     
