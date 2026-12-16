@@ -24,7 +24,10 @@ export default function page() {
         <select aria-label="Jenis laporan" className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700"
       >
         <option value="semua">Jenis Laporan: Semua Sirkulasi</option>
+        <option value="peminjaman">Jenis Laporan: Peminjaman</option>
+        <option value="denda">Jenis Laporan: Denda &amp; Pengembalian</option>
       </select>
+        
       </div>
     
     
