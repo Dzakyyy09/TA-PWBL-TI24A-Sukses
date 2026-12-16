@@ -40,9 +40,11 @@ export default function page() {
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-4">
-          <div className="font-semibold text-slate-900">Pemrograman Web Modern</div>
-          <div className="mt-1 text-sm text-slate-600">Tersedia: 8/10</div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="rounded-xl border border-slate-200 bg-white p-4">
+            <div className="font-semibold text-slate-900">Pemrograman Web Modern</div>
+            <div className="mt-1 text-sm text-slate-600">Tersedia: 8/10</div>
+          </div>
         </div>
       </div>
     </div>
