@@ -27,6 +27,12 @@ export default function page() {
         <option value="peminjaman">Jenis Laporan: Peminjaman</option>
         <option value="denda">Jenis Laporan: Denda &amp; Pengembalian</option>
       </select>
+      <button
+        type="button"
+        className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 hover:bg-slate-50"
+      >
+        Periode: 1 Des 2026 - 16 Des 2026
+      </button>
         
       </div>
     
