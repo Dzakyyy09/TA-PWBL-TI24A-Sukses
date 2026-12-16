@@ -141,7 +141,7 @@ export default function page() {
                 <tr>
                 <td>PJM-2026-0481</td>
                 <td>
-                  <div>Siti Rahmawati</div>
+                  <div className="rounded-xl border border-slate-200">Siti Rahmawati</div>
                   <div>21040115</div>
                 </td>
                 <td>Algoritma dan Struktur Data</td>
