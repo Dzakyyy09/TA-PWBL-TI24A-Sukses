@@ -75,6 +75,7 @@ export default function page() {
         <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
           <div>Rian - &quot;Algoritma&quot; (Telat 3 Hari)</div>
           <div>Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
+          <div>Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
         </div>
       </div>
     </div>
