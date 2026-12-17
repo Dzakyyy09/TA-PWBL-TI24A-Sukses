@@ -4,7 +4,7 @@ export default function page() {
   return (
     <div className="min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-6xl space-y-4">
-        <div className="rounded-xl border border-slate-200 bg-white p-6">
+        <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
           <h1 className="text-xl font-bold text-slate-900">
             Selamat Datang di Portal Perpustakaan Web
           </h1>
