@@ -38,7 +38,12 @@ export default function page() {
           </div>
         </div>
 
-        <h2 className="pt-2 text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
+        <div className="flex items-center justify-between pt-2">
+          <h2 className="text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
+          <a href="#" className="text-sm font-medium text-blue-600 hover:underline">
+            Lihat Semua
+          </a>
+        </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-xl border border-slate-200 bg-white p-4">
