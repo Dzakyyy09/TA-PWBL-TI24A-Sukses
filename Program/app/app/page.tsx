@@ -67,6 +67,7 @@ export default function page() {
         <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
           <div>Ahmad Rizky meminjam &quot;Pemrograman Web Modern&quot;</div>
           <div>Siti Aminah mengembalikan &quot;Basis Data&quot;</div>
+          <div>Budi Santoso meminjam &quot;Kecerdasan Buatan&quot;</div>
         </div>
       </div>
     </div>
