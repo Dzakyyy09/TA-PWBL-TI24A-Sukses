@@ -53,7 +53,7 @@ export default function page() {
 
           <div className="rounded-xl border border-slate-200 bg-white p-4">
             <div className="font-semibold text-slate-900">Sistem Informasi Manajemen</div>
-            <div className="mt-1 text-sm text-slate-600">Tersedia: 6/10</div>
+            <div className="mt-1 text-sm text-emerald-600">Tersedia: 6/10</div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-4">
