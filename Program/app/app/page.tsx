@@ -71,6 +71,10 @@ export default function page() {
         </div>
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
+
+        <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
+          Rian - &quot;Algoritma&quot; (Telat 3 Hari)
+        </div>
       </div>
     </div>
   )
