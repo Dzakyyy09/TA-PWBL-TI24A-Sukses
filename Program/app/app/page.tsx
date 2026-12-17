@@ -61,6 +61,8 @@ export default function page() {
             <div className="mt-1 text-sm text-slate-600">Tersedia: 9/10</div>
           </div>
         </div>
+
+        <h2 className="pt-2 text-lg font-bold text-slate-900">Aktivitas Peminjaman Terbaru</h2>
       </div>
     </div>
   )
