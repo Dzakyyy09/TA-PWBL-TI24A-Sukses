@@ -76,6 +76,9 @@ export default function page() {
           <div>Rian - &quot;Algoritma&quot; (Telat 3 Hari)</div>
           <div>Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
           <div>Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
+          <button className="mt-2 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600">
+            Kirim Pengingat Masal
+          </button>
         </div>
       </div>
     </div>
