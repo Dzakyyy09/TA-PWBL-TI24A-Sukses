@@ -69,6 +69,8 @@ export default function page() {
           <div>Siti Aminah mengembalikan &quot;Basis Data&quot;</div>
           <div>Budi Santoso meminjam &quot;Kecerdasan Buatan&quot;</div>
         </div>
+
+        <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
       </div>
     </div>
   )
