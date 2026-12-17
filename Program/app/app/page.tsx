@@ -63,6 +63,10 @@ export default function page() {
         </div>
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Aktivitas Peminjaman Terbaru</h2>
+
+        <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
+          Ahmad Rizky meminjam &quot;Pemrograman Web Modern&quot;
+        </div>
       </div>
     </div>
   )
