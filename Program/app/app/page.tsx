@@ -90,7 +90,7 @@ export default function page() {
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
 
-        <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
+        <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
           <div className="text-red-600">Rian - &quot;Algoritma&quot; (Telat 3 Hari)</div>
           <div className="text-red-600">Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
           <div className="text-amber-600">Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
