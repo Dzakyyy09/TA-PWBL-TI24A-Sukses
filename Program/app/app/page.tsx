@@ -1,7 +1,7 @@
 import React from 'react'
 import Link from 'next/link'
 
-export default function page() {
+export default function Page() {
   return (
     <div className="min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-6xl space-y-4">
@@ -10,7 +10,11 @@ export default function page() {
         </div>
 
         <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-          <h1 className="text-xl font-bold tracking-tight text-slate-900">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500">
+            <span>Beranda Utama</span>
+            <span>Senin, 14 Des 2026</span>
+          </div>
+          <h1 className="mt-2 text-xl font-bold tracking-tight text-slate-900">
             Selamat Datang di Portal Perpustakaan Web
           </h1>
           <p className="mt-1 text-sm leading-relaxed text-slate-600">
@@ -107,7 +111,10 @@ export default function page() {
             <div className="py-2 text-red-600">Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
             <div className="pt-2 text-amber-600">Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
           </div>
-          <button className="mt-3 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 transition-colors hover:bg-slate-100">
+          <button
+            type="button"
+            className="mt-3 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 transition-colors hover:bg-slate-100"
+          >
             Kirim Pengingat Masal
           </button>
         </div>
