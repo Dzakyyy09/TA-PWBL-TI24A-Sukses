@@ -40,7 +40,7 @@ export default function page() {
         </div>
 
         <div className="flex items-center justify-between pt-2">
-          <h2 className="text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
+          <h2 className="text-lg font-bold tracking-tight text-slate-900">Buku Terbaru & Populer</h2>
           <Link
             href="/katalogbuku"
             className="text-sm font-medium text-blue-600 transition-colors hover:text-blue-700 hover:underline"
@@ -83,7 +83,9 @@ export default function page() {
           </div>
         </div>
 
-        <h2 className="pt-2 text-lg font-bold text-slate-900">Aktivitas Peminjaman Terbaru</h2>
+        <h2 className="pt-2 text-lg font-bold tracking-tight text-slate-900">
+          Aktivitas Peminjaman Terbaru
+        </h2>
 
         <div className="divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
           <div className="pb-2">Ahmad Rizky meminjam &quot;Pemrograman Web Modern&quot;</div>
@@ -91,7 +93,9 @@ export default function page() {
           <div className="pt-2">Budi Santoso meminjam &quot;Kecerdasan Buatan&quot;</div>
         </div>
 
-        <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
+        <h2 className="pt-2 text-lg font-bold tracking-tight text-slate-900">
+          Pengingat Jatuh Tempo
+        </h2>
 
         <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
           <div className="divide-y divide-slate-100">
