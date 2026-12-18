@@ -90,11 +90,13 @@ export default function page() {
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
 
-        <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
-          <div className="text-red-600">Rian - &quot;Algoritma&quot; (Telat 3 Hari)</div>
-          <div className="text-red-600">Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
-          <div className="text-amber-600">Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
-          <button className="mt-2 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 hover:bg-slate-100">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
+          <div className="divide-y divide-slate-100">
+            <div className="pb-2 text-red-600">Rian - &quot;Algoritma&quot; (Telat 3 Hari)</div>
+            <div className="py-2 text-red-600">Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
+            <div className="pt-2 text-amber-600">Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
+          </div>
+          <button className="mt-3 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 hover:bg-slate-100">
             Kirim Pengingat Masal
           </button>
         </div>
