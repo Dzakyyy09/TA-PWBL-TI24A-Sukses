@@ -9,7 +9,7 @@ export default function page() {
           <h1 className="text-xl font-bold text-slate-900">
             Selamat Datang di Portal Perpustakaan Web
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1 text-sm leading-relaxed text-slate-600">
             Kelola koleksi buku, pantau sirkulasi peminjaman, dan cek status ketersediaan hari ini.
           </p>
           <button className="mt-3 rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-blue-700">
