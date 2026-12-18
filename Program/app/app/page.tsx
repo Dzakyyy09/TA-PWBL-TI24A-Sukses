@@ -29,21 +29,25 @@ export default function Page() {
           <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="text-sm text-slate-500">Total Koleksi</div>
             <div className="mt-1 text-2xl font-bold tracking-tight text-slate-900">2,450 Buku</div>
+            <div className="mt-1 text-xs font-medium text-emerald-600">+14 buku minggu ini</div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="text-sm text-slate-500">Dipinjam Saat Ini</div>
             <div className="mt-1 text-2xl font-bold tracking-tight text-slate-900">184 Buku</div>
+            <div className="mt-1 text-xs text-slate-500">Sirkulasi aktif</div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="text-sm text-slate-500">Anggota Aktif</div>
             <div className="mt-1 text-2xl font-bold tracking-tight text-slate-900">842 Anggota</div>
+            <div className="mt-1 text-xs font-medium text-emerald-600">+8 pendaftaran baru</div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="text-sm text-slate-500">Terlambat Kembali</div>
             <div className="mt-1 text-2xl font-bold tracking-tight text-red-600">12 Buku</div>
+            <div className="mt-1 text-xs font-medium text-red-600">Butuh tindakan</div>
           </div>
         </div>
 
