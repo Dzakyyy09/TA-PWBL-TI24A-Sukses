@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 
 export default function page() {
   return (
@@ -40,9 +41,9 @@ export default function page() {
 
         <div className="flex items-center justify-between pt-2">
           <h2 className="text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
-          <a href="#" className="text-sm font-medium text-blue-600 hover:underline">
+          <Link href="/katalog" className="text-sm font-medium text-blue-600 hover:underline">
             Lihat Semua
-          </a>
+          </Link>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
