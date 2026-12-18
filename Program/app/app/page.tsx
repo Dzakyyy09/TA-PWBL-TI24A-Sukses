@@ -43,7 +43,7 @@ export default function page() {
           <h2 className="text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
           <Link
             href="/katalogbuku"
-            className="text-sm font-medium text-blue-600 transition-colors hover:underline"
+            className="text-sm font-medium text-blue-600 transition-colors hover:text-blue-700 hover:underline"
           >
             Lihat Semua
           </Link>
