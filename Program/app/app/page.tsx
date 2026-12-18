@@ -66,7 +66,7 @@ export default function page() {
           <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="font-semibold text-slate-900">Sistem Informasi Manajemen</div>
             <div className="mt-1 text-sm text-emerald-600">Tersedia: 6/10</div>
-            <button className="mt-3 w-full rounded border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-50">
+            <button className="mt-3 w-full rounded border border-slate-300 px-3 py-1 text-sm text-slate-700 transition-colors hover:bg-slate-50">
               Detail
             </button>
           </div>
