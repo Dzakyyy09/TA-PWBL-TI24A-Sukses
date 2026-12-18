@@ -82,10 +82,10 @@ export default function page() {
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Aktivitas Peminjaman Terbaru</h2>
 
-        <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
-          <div>Ahmad Rizky meminjam &quot;Pemrograman Web Modern&quot;</div>
-          <div>Siti Aminah mengembalikan &quot;Basis Data&quot;</div>
-          <div>Budi Santoso meminjam &quot;Kecerdasan Buatan&quot;</div>
+        <div className="divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 shadow-sm">
+          <div className="pb-2">Ahmad Rizky meminjam &quot;Pemrograman Web Modern&quot;</div>
+          <div className="py-2">Siti Aminah mengembalikan &quot;Basis Data&quot;</div>
+          <div className="pt-2">Budi Santoso meminjam &quot;Kecerdasan Buatan&quot;</div>
         </div>
 
         <h2 className="pt-2 text-lg font-bold text-slate-900">Pengingat Jatuh Tempo</h2>
