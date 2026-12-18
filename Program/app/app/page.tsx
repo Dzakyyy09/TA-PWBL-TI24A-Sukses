@@ -41,7 +41,7 @@ export default function page() {
 
         <div className="flex items-center justify-between pt-2">
           <h2 className="text-lg font-bold text-slate-900">Buku Terbaru & Populer</h2>
-          <Link href="/katalog" className="text-sm font-medium text-blue-600 hover:underline">
+          <Link href="/katalogbuku" className="text-sm font-medium text-blue-600 hover:underline">
             Lihat Semua
           </Link>
         </div>
