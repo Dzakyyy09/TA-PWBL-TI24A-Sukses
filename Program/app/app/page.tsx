@@ -18,7 +18,7 @@ export default function page() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-xl border border-slate-200 bg-white p-4">
+          <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <div className="text-sm text-slate-500">Total Koleksi</div>
             <div className="mt-1 text-2xl font-bold text-slate-900">2,450 Buku</div>
           </div>
