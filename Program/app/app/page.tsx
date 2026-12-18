@@ -96,7 +96,7 @@ export default function page() {
             <div className="py-2 text-red-600">Dina - &quot;Sistem Informasi&quot; (Telat 2 Hari)</div>
             <div className="pt-2 text-amber-600">Hendra - &quot;Basis Data&quot; (Jatuh Tempo Hari Ini)</div>
           </div>
-          <button className="mt-3 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 hover:bg-slate-100">
+          <button className="mt-3 w-full rounded border border-slate-300 bg-slate-50 px-3 py-1.5 text-sm font-medium text-blue-600 transition-colors hover:bg-slate-100">
             Kirim Pengingat Masal
           </button>
         </div>
