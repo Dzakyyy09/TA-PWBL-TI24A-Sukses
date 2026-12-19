@@ -7,29 +7,30 @@ export default function Page() {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
-  <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
-    <div>
-      <h1 className="text-2xl font-bold">Katalog Buku</h1>
-      <p className="text-sm text-gray-500">Daftar koleksi buku perpustakaan</p>
-    </div>
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+        <div>
+          <h1 className="text-2xl font-bold">Katalog Buku</h1>
+          <p className="text-sm text-gray-500">
+            Daftar koleksi buku perpustakaan
+          </p>
+        </div>
 
-    <button
-  type="button"
-  onClick={() => setIsTambahOpen(true)}
-  className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700 sm:w-auto"
->
-      <span>+</span>
-      <span>Tambah Buku</span>
-    </button>
-  </div>
+        <button
+          type="button"
+          onClick={() => setIsTambahOpen(true)}
+          className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700 sm:w-auto"
+        >
+          <span>+</span>
+          <span>Tambah Buku</span>
+        </button>
+      </div>
 
-  <div className="mt-6 flex flex-col gap-3 xl:flex-row xl:flex-wrap xl:items-center">
-    <input
-      type="text"
-      placeholder="Cari judul, penulis, kategori, atau ISBN..."
-      className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
-    /> 
-        
+      <div className="mt-6 flex flex-col gap-3 xl:flex-row xl:flex-wrap xl:items-center">
+        <input
+          type="text"
+          placeholder="Cari judul, penulis, kategori, atau ISBN..."
+          className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
+        />
 
         <div className="flex flex-wrap gap-2">
           <button
@@ -69,10 +70,10 @@ export default function Page() {
             Sejarah
           </button>
         </div>
-        <div className="ml-auto flex items-center gap-2"></div>
+        <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center xl:ml-auto"></div>
         <select
-          aria-label="Urutkan buku"
-          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
+          aria-label="Urutan buku"
+          className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-700 sm:w-auto"
         >
           <option value="terbaru">Urutkan: Terbaru</option>
           <option value="judul-asc">Judul (A - Z)</option>
@@ -80,8 +81,8 @@ export default function Page() {
         </select>
 
         <select
-          aria-label="Filter status buku"
-          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
+          aria-label="Status buku"
+          className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-700 sm:w-auto"
         >
           <option value="semua">Status: Semua</option>
           <option value="tersedia">Tersedia</option>
@@ -124,22 +125,21 @@ export default function Page() {
         </article>
       </div>
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
-  <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
-  <div className="flex flex-wrap items-center gap-1.5">
-  </div>
-          <button
-            type="button"
-            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-50"
-          >
-            Sebelumnya
-          </button>
-          <button
-            type="button"
-            className="rounded-lg bg-blue-600 px-3 py-1.5 font-semibold text-white"
-          >
-            1
-          </button>
-        </div>
+        <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
+        <div className="flex flex-wrap items-center gap-1.5"></div>
+        <button
+          type="button"
+          className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-50"
+        >
+          Sebelumnya
+        </button>
+        <button
+          type="button"
+          className="rounded-lg bg-blue-600 px-3 py-1.5 font-semibold text-white"
+        >
+          1
+        </button>
+      </div>
     </div>
   );
 }
