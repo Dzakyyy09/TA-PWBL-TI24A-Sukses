@@ -14,9 +14,10 @@ export default function Page() {
     </div>
 
     <button
-      type="button"
-      onClick={() => setIsTambahOpen(true)}
-      className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700 sm:w-auto
+  type="button"
+  onClick={() => setIsTambahOpen(true)}
+  className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700 sm:w-auto"
+>
       <span>+</span>
       <span>Tambah Buku</span>
     </button>
