@@ -49,7 +49,12 @@ export default function page() {
             <h2 className="mt-3 text-xs font-bold text-slate-900">
               Pemrograman Web dengan Next.js
             </h2>
-            <p className="mt-1 text-[11px] text-blue-600">Teknologi</p>
+            
+            <div className="mt-2 space-y-1 text-[11px] text-slate-500">
+              <p className="truncate">Penulis: Andi Prasetyo</p>
+              <p className="truncate">ISBN: 978-602-1234</p>
+            </div>
+            
           </article>
         </div>
       </div>
