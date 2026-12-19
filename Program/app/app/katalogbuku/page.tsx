@@ -123,9 +123,18 @@ export default function Page() {
           </div>
         </article>
       </div>
-      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 text-xs">
+      <div className="mt-auto flex flex-wrap items-center justify-start gap-3 pt-6 text-xs">
         <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
+        
       </div>
+      <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-medium text-slate-600 hover:bg-slate-50"
+          >
+            Sebelumnya
+          </button>
+        </div>
     </div>
   );
 }
