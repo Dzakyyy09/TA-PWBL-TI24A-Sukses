@@ -1,7 +1,16 @@
 'use client'
 
 import React, { useState } from 'react'
-export default function page() {
+export default function LaporanPage() {
+  const [search, setSearch] = useState('')
+  const [page, setPage] = useState(1)
+
+  const rows = [
+    { periode: '01 - 15 Des 2026', pinjam: 420, kembali: 385, telat: 12, denda: 'Rp 340.000', status: 'Selesai' },
+    { periode: 'Nov 2026', pinjam: 980, kembali: 910, telat: 28, denda: 'Rp 820.000', status: 'Selesai' },
+    { periode: 'Okt 2026', pinjam: 1120, kembali: 1040, telat: 35, denda: 'Rp 950.000', status: 'Selesai' },
+    { periode: 'Sep 2026', pinjam: 850, kembali: 790, telat: 22, denda: 'Rp 580.000', status: 'Selesai' },
+  ]
   return (
     <div>
       <div>
