@@ -123,6 +123,9 @@ export default function Page() {
           </div>
         </article>
       </div>
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
+      </div>
     </div>
   );
 }
