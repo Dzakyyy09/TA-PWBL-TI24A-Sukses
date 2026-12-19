@@ -72,6 +72,12 @@ export default function LaporanPage() {
         placeholder="Search"
         className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-800"
       />
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <div className="rounded-xl border border-slate-200 bg-white p-4">
+    <p className="text-xs text-slate-500">Total Peminjaman</p>
+    <h2 className="mt-2 text-2xl font-bold">1,420</h2>
+  </div>
+</div>
     </div>
     
     
