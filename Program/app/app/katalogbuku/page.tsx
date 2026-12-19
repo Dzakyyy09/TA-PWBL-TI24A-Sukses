@@ -38,12 +38,11 @@ export default function page() {
         <option value="tersedia">Tersedia</option>
         <option value="dipinjam">Dipinjam Semua</option>
       </select>
-     
-  
-
 
 
       </div>
-    </div>
-  )
-}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+        </div>
+      </div>
+    )
+  }
