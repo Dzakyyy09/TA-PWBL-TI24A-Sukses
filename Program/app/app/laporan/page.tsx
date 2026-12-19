@@ -76,6 +76,9 @@ export default function LaporanPage() {
   <div className="rounded-xl border border-slate-200 bg-white p-4">
     <p className="text-xs text-slate-500">Total Peminjaman</p>
     <h2 className="mt-2 text-2xl font-bold">1,420</h2>
+    <p className="mt-2 text-xs text-slate-500">
+      <span className="font-semibold text-emerald-600">+12%</span> dari bulan lalu
+    </p>
   </div>
   <div className="rounded-xl border border-slate-200 bg-white p-4">
   <p className="text-xs text-slate-500">Pengembalian Tepat Waktu</p>
