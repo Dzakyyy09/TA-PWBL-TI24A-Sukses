@@ -7,22 +7,29 @@ export default function Page() {
 
   return (
     <div className="min-h-screen bg-slate-50 p-6 text-slate-900">
+  <div className="flex items-start justify-between gap-4">
+    <div>
       <h1 className="text-2xl font-bold">Katalog Buku</h1>
       <p className="text-sm text-gray-500">Daftar koleksi buku perpustakaan</p>
-      <div className="mt-6 flex flex-row items-center justify-start gap-2">
-        <input
-          type="text"
-          placeholder="Cari judul, penulis, kategori, atau ISBN..."
-          className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
-        />
-        <button
-          type="button"
-          onClick={() => setIsTambahOpen(true)}
-          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700"
-        >
-          <span>+</span>
-          <span>Tambah Buku</span>
-        </button>
+    </div>
+
+    <button
+      type="button"
+      onClick={() => setIsTambahOpen(true)}
+      className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700"
+    >
+      <span>+</span>
+      <span>Tambah Buku</span>
+    </button>
+  </div>
+
+  <div className="mt-6 flex flex-row items-center justify-start gap-2">
+    <input
+      type="text"
+      placeholder="Cari judul, penulis, kategori, atau ISBN..."
+      className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
+    /> 
+        
 
         <div className="flex flex-wrap gap-2">
           <button
