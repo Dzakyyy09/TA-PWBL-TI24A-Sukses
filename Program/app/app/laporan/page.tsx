@@ -101,7 +101,17 @@ export default function LaporanPage() {
             <h2 className="text-sm font-semibold">Rincian Laporan Sirkulasi Buku</h2>
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs"></table>
+            <table className="w-full text-left text-xs"><thead>
+                <tr className="border-b border-slate-200 bg-slate-50 text-slate-500">
+                  <th className="px-5 py-3">Periode / Tanggal</th>
+                  <th className="px-5 py-3">Buku Dipinjam</th>
+                  <th className="px-5 py-3">Buku Dikembalikan</th>
+                  <th className="px-5 py-3">Terlambat</th>
+                  <th className="px-5 py-3">Denda Terkumpul</th>
+                  <th className="px-5 py-3">Status Laporan</th>
+                </tr>
+              </thead></table>
+            
   </div>
   </div>
     
