@@ -12,10 +12,14 @@ export default function LaporanPage() {
     { periode: 'Sep 2026', pinjam: 850, kembali: 790, telat: 22, denda: 'Rp 580.000', status: 'Selesai' },
   ]
   return (
-    <div>
-      <div>
-        <h1>Laporan</h1>
-        <p>Rekapitulasi sirkulasi peminjaman, pengembalian, dan denda perpustakaan</p>
+    <div className="min-h-screen bg-slate-50 p-6 text-slate-900">
+      <div className="mx-auto max-w-7xl space-y-5">
+        <div>
+          <h1 className="text-2xl font-bold">Laporan</h1>
+          <p className="text-sm text-slate-500">
+            Rekapitulasi sirkulasi peminjaman, pengembalian, dan denda perpustakaan
+          </p>
+        </div>
       </div>
       <div className="flex items-start justify-between">
           <button
