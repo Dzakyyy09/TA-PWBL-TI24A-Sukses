@@ -53,6 +53,12 @@ export default function page() {
             <div className="mt-2 space-y-1 text-[11px] text-slate-500">
               <p className="truncate">Penulis: Andi Prasetyo</p>
               <p className="truncate">ISBN: 978-602-1234</p>
+              <div className="mt-2.5">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                Tersedia: 8 / 10
+              </span>
+            </div>
             </div>
             
           </article>
