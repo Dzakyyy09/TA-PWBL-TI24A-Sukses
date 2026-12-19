@@ -7,7 +7,7 @@ export default function Page() {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
-  <div className="flex items-start justify-between gap-4">
+  <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
     <div>
       <h1 className="text-2xl font-bold">Katalog Buku</h1>
       <p className="text-sm text-gray-500">Daftar koleksi buku perpustakaan</p>
