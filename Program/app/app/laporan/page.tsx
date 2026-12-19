@@ -85,6 +85,11 @@ export default function LaporanPage() {
   <p className="text-xs text-slate-500">Buku Terlambat / Dipinjam</p>
   <h2 className="mt-2 text-2xl font-bold">142</h2>
 </div>
+<div className="rounded-xl border border-slate-200 bg-white p-4">
+  <p className="text-xs text-slate-500">Total Denda Terkumpul</p>
+  <h2 className="mt-2 text-2xl font-bold">Rp 1.450.000</h2>
+  <p className="mt-2 text-xs text-slate-500">15 transaksi denda</p>
+</div>
 </div>
     </div>
     
