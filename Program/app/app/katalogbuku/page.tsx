@@ -88,7 +88,7 @@ export default function Page() {
           <option value="dipinjam">Dipinjam Semua</option>
         </select>
       </div>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
           <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
             ---
