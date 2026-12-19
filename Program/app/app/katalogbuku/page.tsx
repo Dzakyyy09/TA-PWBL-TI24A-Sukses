@@ -23,11 +23,11 @@ export default function Page() {
     </button>
   </div>
 
-  <div className="mt-6 flex flex-row items-center justify-start gap-2">
+  <div className="mt-6 flex flex-col gap-3 xl:flex-row xl:flex-wrap xl:items-center">
     <input
       type="text"
       placeholder="Cari judul, penulis, kategori, atau ISBN..."
-      className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
+      className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
     /> 
         
 
