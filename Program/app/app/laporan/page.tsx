@@ -94,11 +94,20 @@ export default function LaporanPage() {
   <p className="text-xs text-slate-500">Total Denda Terkumpul</p>
   <h2 className="mt-2 text-2xl font-bold">Rp 1.450.000</h2>
   <p className="mt-2 text-xs text-slate-500">15 transaksi denda</p>
+  
 </div>
-</div>
-    </div>
+<div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+          <div className="border-b border-slate-100 px-5 py-3.5">
+            <h2 className="text-sm font-semibold">Rincian Laporan Sirkulasi Buku</h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs"></table>
+  </div>
+  </div>
     
     
     
+  </div>  
+  </div> 
   )
 }
