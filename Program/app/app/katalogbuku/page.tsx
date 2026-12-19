@@ -6,7 +6,7 @@ export default function Page() {
   const [isTambahOpen, setIsTambahOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-slate-50 p-6 text-slate-900">
+    <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
   <div className="flex items-start justify-between gap-4">
     <div>
       <h1 className="text-2xl font-bold">Katalog Buku</h1>
