@@ -1,82 +1,121 @@
-import React from 'react'
-import Image from 'next/image'
+"use client";
 
-export default function page() {
+import React, { useState } from "react";
+
+export default function Page() {
+  const [isTambahOpen, setIsTambahOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-slate-50 p-6 text-slate-900">
       <h1 className="text-2xl font-bold">Katalog Buku</h1>
       <p className="text-sm text-gray-500">Daftar koleksi buku perpustakaan</p>
-    <div className="mt-6 flex flex-row items-center justify-start gap-2">
+      <div className="mt-6 flex flex-row items-center justify-start gap-2">
         <input
           type="text"
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
         />
-        
+        <button
+          type="button"
+          onClick={() => setIsTambahOpen(true)}
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-blue-700"
+        >
+          <span>+</span>
+          <span>Tambah Buku</span>
+        </button>
+
         <div className="flex flex-wrap gap-2">
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Semua</button>
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Teknologi</button>
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Fiksi</button>
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Sains</button>
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Sosial</button>
-          <button type="button" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700">Sejarah</button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Semua
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Teknologi
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Fiksi
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Sains
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Sosial
+          </button>
+          <button
+            type="button"
+            className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
+          >
+            Sejarah
+          </button>
         </div>
         <div className="ml-auto flex items-center gap-2"></div>
         <select
           aria-label="Urutkan buku"
           className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
-          >
+        >
           <option value="terbaru">Urutkan: Terbaru</option>
           <option value="judul-asc">Judul (A - Z)</option>
           <option value="judul-desc">Judul (Z - A)</option>
         </select>
-      
-            <select aria-label="Filter status buku"
-            className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
+
+        <select
+          aria-label="Filter status buku"
+          className="shrink-0 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm outline-none focus:border-blue-500"
         >
-        <option value="semua">Status: Semua</option>
-        <option value="tersedia">Tersedia</option>
-        <option value="dipinjam">Dipinjam Semua</option>
-      </select>
-
-
+          <option value="semua">Status: Semua</option>
+          <option value="tersedia">Tersedia</option>
+          <option value="dipinjam">Dipinjam Semua</option>
+        </select>
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
         <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
-            <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
-              ---
-            </div>
-            <h2 className="mt-3 text-xs font-bold text-slate-900">
-              Pemrograman Web dengan Next.js
-            </h2>
-            
-            <div className="mt-2 space-y-1 text-[11px] text-slate-500">
-              <p className="truncate">Penulis: Andi Prasetyo</p>
-              <p className="truncate">ISBN: 978-602-1234</p>
-              <div className="mt-2.5">
+          <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
+            ---
+          </div>
+          <h2 className="mt-3 text-xs font-bold text-slate-900">
+            Pemrograman Web dengan Next.js
+          </h2>
+
+          <div className="mt-2 space-y-1 text-[11px] text-slate-500">
+            <p className="truncate">Penulis: Andi Prasetyo</p>
+            <p className="truncate">ISBN: 978-602-1234</p>
+            <div className="mt-2.5">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
                 Tersedia: 8 / 10
               </span>
               <div className="mt-3 flex items-center gap-2 border-t border-slate-100 pt-3">
-              <button
-                type="button"
-                className="flex-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-50"
-              >
-                Detail
-              </button>
-              <button
-                type="button"
-                className="flex-1 rounded-lg bg-blue-600 px-2.5 py-1.5 text-[11px] font-semibold text-white hover:bg-blue-700"
-              >
-                Pinjam Buku
-              </button>
+                <button
+                  type="button"
+                  className="flex-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-50"
+                >
+                  Detail
+                </button>
+                <button
+                  type="button"
+                  className="flex-1 rounded-lg bg-blue-600 px-2.5 py-1.5 text-[11px] font-semibold text-white hover:bg-blue-700"
+                >
+                  Pinjam Buku
+                </button>
+              </div>
             </div>
-            </div>
-            </div>
-          </article>
-          
-        </div>
+          </div>
+        </article>
       </div>
-    )
-  }
+    </div>
+  );
+}
