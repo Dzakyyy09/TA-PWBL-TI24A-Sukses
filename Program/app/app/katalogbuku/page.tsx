@@ -58,10 +58,24 @@ export default function page() {
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
                 Tersedia: 8 / 10
               </span>
+              <div className="mt-3 flex items-center gap-2 border-t border-slate-100 pt-3">
+              <button
+                type="button"
+                className="flex-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-50"
+              >
+                Detail
+              </button>
+              <button
+                type="button"
+                className="flex-1 rounded-lg bg-blue-600 px-2.5 py-1.5 text-[11px] font-semibold text-white hover:bg-blue-700"
+              >
+                Pinjam Buku
+              </button>
             </div>
             </div>
-            
+            </div>
           </article>
+          
         </div>
       </div>
     )
