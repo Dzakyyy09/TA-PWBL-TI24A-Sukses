@@ -86,9 +86,10 @@ export default function LaporanPage() {
     <p className="mt-2 text-xs text-slate-500">87.8% tingkat pengembalian</p>
   </div>
 <div className="rounded-xl border border-slate-200 bg-white p-4">
-  <p className="text-xs text-slate-500">Buku Terlambat / Dipinjam</p>
-  <h2 className="mt-2 text-2xl font-bold">142</h2>
-</div>
+    <p className="text-xs text-slate-500">Buku Terlambat / Dipinjam</p>
+    <h2 className="mt-2 text-2xl font-bold">142</h2>
+    <p className="mt-2 text-xs text-slate-500">30 kasus belum kembali</p>
+  </div>
 <div className="rounded-xl border border-slate-200 bg-white p-4">
   <p className="text-xs text-slate-500">Total Denda Terkumpul</p>
   <h2 className="mt-2 text-2xl font-bold">Rp 1.450.000</h2>
