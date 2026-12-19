@@ -94,8 +94,18 @@ export default function LaporanPage() {
   <p className="text-xs text-slate-500">Total Denda Terkumpul</p>
   <h2 className="mt-2 text-2xl font-bold">Rp 1.450.000</h2>
   <p className="mt-2 text-xs text-slate-500">15 transaksi denda</p>
-  
 </div>
+<div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <div className="rounded-xl border border-slate-200 bg-white p-5 lg:col-span-2">
+            <div className="flex items-center justify-between">
+              <h2 className="text-sm font-semibold">Tren Peminjaman & amp; Pengembalian</h2>
+              <div className="flex gap-4 text-xs text-slate-600">
+                <span>● Peminjaman</span>
+                <span>● Pengembalian</span>
+              </div>
+            </div>
+          </div>
+        </div>
 <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
           <div className="border-b border-slate-100 px-5 py-3.5">
             <h2 className="text-sm font-semibold">Rincian Laporan Sirkulasi Buku</h2>
@@ -110,13 +120,9 @@ export default function LaporanPage() {
                   <th className="px-5 py-3">Denda Terkumpul</th>
                   <th className="px-5 py-3">Status Laporan</th>
                 </tr>
-              </thead></table>
-            
+              </thead></table>   
+          </div>
   </div>
-  </div>
-    
-    
-    
   </div>  
   </div> 
   )
