@@ -7,6 +7,9 @@ export default function page() {
           <div className="w-full text-left sm:w-auto">
             <p className="text-xs text-slate-400">Dashboard / Peminjaman</p>
             <h1 className="mt-1 text-2xl font-bold text-slate-900">Peminjaman Buku</h1>
+            <p className="mt-1 text-sm text-slate-500">
+  Kelola data peminjaman, pengembalian, dan status sirkulasi buku perpustakaan
+</p>
           </div>
 
           <button
