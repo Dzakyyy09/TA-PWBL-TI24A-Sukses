@@ -2,12 +2,16 @@ import React from 'react'
 
 export default function page() {
   return (
-    <div className="mt-6 flex flex-wrap items-center justify-start gap-3">
-        <input
-          type="text"
-          placeholder="Cari nama peminjam, judul buku, atau ID..."
-          className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
-        />
+    <div className="min-h-screen bg-slate-50 px-4 py-6 text-slate-900 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl">
+        <div className="mt-6 flex flex-wrap items-center justify-start gap-3">
+          <input
+            type="text"
+            placeholder="Cari nama peminjam, judul buku, atau ID..."
+            className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
+          />
+        </div>  
+        </div>
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
@@ -182,6 +186,7 @@ export default function page() {
             <tbody className="divide-y divide-slate-100 text-sm" />
           </table>
         </div>
+        
       </div>
         
       </div>
