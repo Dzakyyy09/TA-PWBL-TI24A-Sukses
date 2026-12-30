@@ -3,19 +3,27 @@ import React from 'react'
 export default function page() {
   return (
     <div className="min-h-screen bg-slate-50 px-4 py-6 text-slate-900 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
-        <div>
-  <p className="text-xs text-slate-400">Dashboard / Peminjaman</p>
-  <h1 className="mt-1 text-2xl font-bold text-slate-900">Peminjaman Buku</h1>
-</div>
-        <div className="mt-6 flex flex-wrap items-center justify-start gap-3">
+     <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="w-full text-left sm:w-auto">
+            <p className="text-xs text-slate-400">Dashboard / Peminjaman</p>
+            <h1 className="mt-1 text-2xl font-bold text-slate-900">Peminjaman Buku</h1>
+          </div>
+
+          <button
+            type="button"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-700"
+          >
+            + Tambah Peminjaman Baru
+          </button>
+        </div>
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
           <input
             type="text"
             placeholder="Cari nama peminjam, judul buku, atau ID..."
             className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
           />
-        </div>  
-        </div>
+          </div>
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
