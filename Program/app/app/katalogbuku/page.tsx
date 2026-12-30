@@ -127,9 +127,18 @@ export default function Page() {
           <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
             ---
           </div>
-          <h2 className="mt-3 text-xs font-bold text-slate-900">Dasar-Dasar Basis Data</h2>
-          <p className="truncate text-[11px] text-slate-500">Penulis: Prof Ir.Fahmawati</p>
-          <p className="truncate text-[11px] text-slate-500">ISBN: 978-602-5678</p>
+          <span className="mt-1 inline-block rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-blue-700">
+            Teknologi
+          </span>
+          <h2 className="mt-3 text-xs font-bold text-slate-900">
+            Dasar-Dasar Basis Data
+          </h2>
+          <p className="truncate text-[11px] text-slate-500">
+            Penulis: Prof Ir.Fahmawati
+          </p>
+          <p className="truncate text-[11px] text-slate-500">
+            ISBN: 978-602-5678
+          </p>
         </article>
       </div>
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
@@ -147,7 +156,6 @@ export default function Page() {
         >
           1
         </button>
-        
       </div>
     </div>
   );
