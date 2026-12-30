@@ -129,6 +129,7 @@ export default function Page() {
           </div>
           <h2 className="mt-3 text-xs font-bold text-slate-900">Dasar-Dasar Basis Data</h2>
           <p className="truncate text-[11px] text-slate-500">Penulis: Prof Ir.Fahmawati</p>
+          <p className="truncate text-[11px] text-slate-500">ISBN: 978-602-5678</p>
         </article>
       </div>
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
