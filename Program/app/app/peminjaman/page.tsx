@@ -4,6 +4,10 @@ export default function page() {
   return (
     <div className="min-h-screen bg-slate-50 px-4 py-6 text-slate-900 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
+        <div>
+  <p className="text-xs text-slate-400">Dashboard / Peminjaman</p>
+  <h1 className="mt-1 text-2xl font-bold text-slate-900">Peminjaman Buku</h1>
+</div>
         <div className="mt-6 flex flex-wrap items-center justify-start gap-3">
           <input
             type="text"
