@@ -123,6 +123,13 @@ export default function Page() {
             </div>
           </div>
         </article>
+        <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
+          <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
+            ---
+          </div>
+          <h2 className="mt-3 text-xs font-bold text-slate-900">Algoritma &amp; Struktur Data</h2>
+          <p className="truncate text-[11px] text-slate-500">Penulis: Budi Santoso</p>
+        </article>
       </div>
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
         <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
@@ -139,6 +146,7 @@ export default function Page() {
         >
           1
         </button>
+        
       </div>
     </div>
   );
