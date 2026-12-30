@@ -139,6 +139,10 @@ export default function Page() {
           <p className="truncate text-[11px] text-slate-500">
             ISBN: 978-602-5678
           </p>
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+            Tersedia: 3 / 5
+          </span>
         </article>
       </div>
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
