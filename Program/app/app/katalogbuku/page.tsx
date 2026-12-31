@@ -133,6 +133,9 @@ export default function Page() {
             </div>
           </div>
           <div className="mt-2 space-y-1 text-[11px] text-slate-500">
+            <h3 className="mt-3 text-sm font-bold text-slate-900">
+            Dasar-Dasar Basis Data
+          </h3>
             <p className="truncate">Penulis: Prof Ir.Fahmawati</p>
             <p className="truncate">ISBN: 978-602-5678</p>
             <div className="mt-2.5">
