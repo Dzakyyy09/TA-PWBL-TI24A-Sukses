@@ -136,6 +136,11 @@ export default function Page() {
             <h3 className="mt-3 text-sm font-bold text-slate-900">
             Dasar-Dasar Basis Data
           </h3>
+          <div className="mt-3">
+            <span className="inline-block rounded-full bg-blue-50 px-2.5 py-0.5 text-[10px] font-semibold text-blue-700">
+              Teknologi
+            </span>
+          </div>
             <p className="truncate">Penulis: Prof Ir.Fahmawati</p>
             <p className="truncate">ISBN: 978-602-5678</p>
             <div className="mt-2.5">
