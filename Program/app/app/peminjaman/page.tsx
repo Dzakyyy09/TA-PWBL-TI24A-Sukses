@@ -20,12 +20,14 @@ export default function page() {
         </button>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-          <input
-            type="text"
-            placeholder="Cari nama peminjam, judul buku, atau ID..."
-            className="w-full max-w-md rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
-          />
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-2 xl:flex-nowrap">
+  <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2 xl:flex-nowrap">
+    <input
+      type="text"
+      placeholder="Cari nama peminjam, judul buku, atau ID..."
+      className="min-w-[200px] flex-1 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500"
+    />
+    </div>
           </div>
         <div className="flex flex-wrap items-center gap-2">
           <button
