@@ -73,7 +73,7 @@ export default function page() {
           Rentang Tanggal
         </button>
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {/* Kartu 1: Total Peminjaman */}
+        
         <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
           <p className="text-xs font-medium text-slate-500">Total Peminjaman</p>
           <div className="mt-2 flex items-baseline justify-between">
@@ -106,19 +106,19 @@ export default function page() {
             </span>
           </div>
         </div>
-       <div className="mt-6 w-full overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div className="w-full overflow-x-auto">
-          <table className="w-full border-collapse text-left">
-            <thead>
-              <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-                <th className="whitespace-nowrap px-4 py-3.5">ID PINJAM</th>
-                <th className="whitespace-nowrap px-4 py-3.5">PEMINJAM</th>
-                <th className="whitespace-nowrap px-4 py-3.5">BUKU</th>
-                <th className="whitespace-nowrap px-4 py-3.5">TGL PINJAM</th>
-                <th className="whitespace-nowrap px-4 py-3.5">TGL KEMBALI</th>
-                <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
-                <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
-              </tr>
+        <div className="mt-6 w-full overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+        <table className="w-full min-w-[920px] border-collapse text-left text-sm">
+          <thead>
+            <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+              <th className="whitespace-nowrap px-4 py-3.5">ID PINJAM</th>
+              <th className="whitespace-nowrap px-4 py-3.5">PEMINJAM</th>
+              <th className="whitespace-nowrap px-4 py-3.5">BUKU</th>
+              <th className="whitespace-nowrap px-4 py-3.5">TGL PINJAM</th>
+              <th className="whitespace-nowrap px-4 py-3.5">TGL KEMBALI</th>
+              <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
+              <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
+            </tr>
+
               <tr className="hover:bg-slate-50/70">
                 <td className="whitespace-nowrap px-4 py-3.5 font-mono text-xs text-slate-500">
                   PJM-2026-0482
@@ -157,45 +157,7 @@ export default function page() {
                     </button>
                   </div>
                 </td>
-                <tr className="hover:bg-slate-50/70">
-                <td className="whitespace-nowrap px-4 py-3.5 font-mono text-xs text-slate-500">
-                  PJM-2026-0481
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5">
-                  <div className="font-semibold text-slate-900">Siti Rahmawati</div>
-                  <div className="text-xs text-slate-400">21040115</div>
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5 font-medium text-slate-900">
-                  Algoritma dan Struktur Data
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5 text-slate-600">
-                  08 Des 2026
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5 text-slate-600">
-                  15 Des 2026
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5">
-                  <span className="rounded-full border border-blue-100 bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700">
-                    Dipinjam
-                  </span>
-                </td>
-                <td className="whitespace-nowrap px-4 py-3.5 text-right">
-                  <div className="inline-flex gap-2">
-                    <button
-                      type="button"
-                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
-                    >
-                      Kembalikan
-                    </button>
-                    <button
-                      type="button"
-                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
-                    >
-                      Detail
-                    </button>
-                  </div>
-                </td>
-              </tr>
+                
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-sm" />
@@ -205,7 +167,7 @@ export default function page() {
       </div>
         
       </div>
-      </div>
+      
       
       
   )
