@@ -82,10 +82,10 @@ export default function page() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+       <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
           <p className="text-xs font-medium text-slate-500">Sedang Dipinjam</p>
           <div className="mt-2">
-            <h3 className="text-2xl font-bold text-slate-900">38 Buku</h3>
+            <h3 className="text-2xl font-bold tabular-nums text-slate-900">38 Buku</h3>
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
