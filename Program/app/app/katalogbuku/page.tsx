@@ -94,7 +94,10 @@ export default function Page() {
           <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
             ---
           </div>
-          <h2 className="mt-3 text-xs font-bold text-slate-900">
+          <span className="mt-2 inline-block rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-blue-700">
+            Teknologi
+          </span>
+          <h2 className="mt-2 text-xs font-bold text-slate-900">
             Pemrograman Web dengan Next.js
           </h2>
 
