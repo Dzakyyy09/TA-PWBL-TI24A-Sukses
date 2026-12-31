@@ -127,15 +127,11 @@ export default function Page() {
           </div>
         </article>
         <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
-          <div className="flex h-36 items-end rounded-lg bg-slate-900 p-3 text-xs font-bold text-sky-300">
-            ---
+          <div className="flex h-36 items-center justify-center rounded-lg bg-indigo-100 p-4">
+            <div className="flex h-28 w-20 flex-col justify-end rounded-md bg-indigo-800 p-2 text-[9px] font-bold leading-tight text-white shadow-sm">
+              Dasar-Dasar Basis Data
+            </div>
           </div>
-          <span className="mt-1 inline-block rounded bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-blue-700">
-            Teknologi
-          </span>
-          <h2 className="mt-3 text-xs font-bold text-slate-900">
-            Dasar-Dasar Basis Data
-          </h2>
           <div className="mt-2 space-y-1 text-[11px] text-slate-500">
             <p className="truncate">Penulis: Prof Ir.Fahmawati</p>
             <p className="truncate">ISBN: 978-602-5678</p>
