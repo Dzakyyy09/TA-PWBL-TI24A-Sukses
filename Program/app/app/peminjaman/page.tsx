@@ -13,11 +13,11 @@ export default function page() {
           </div>
 
           <button
-            type="button"
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-700"
-          >
-            + Tambah Peminjaman Baru
-          </button>
+          type="button"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700"
+        >
+          + Tambah Peminjaman Baru
+        </button>
         </div>
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
@@ -106,7 +106,7 @@ export default function page() {
             </span>
           </div>
         </div>
-        <div className="mt-6 w-full overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+        <div className="col-span-full mt-6 w-full overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
         <table className="w-full min-w-[920px] border-collapse text-left text-sm">
           <thead>
             <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
@@ -159,6 +159,7 @@ export default function page() {
                     </button>
                   </div>
                 </td>
+                
                 
               </tr>
           </tbody>
