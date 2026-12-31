@@ -95,9 +95,13 @@ export default function Page() {
             <div className="flex h-28 w-20 flex-col justify-end rounded-md bg-emerald-800 p-2 text-[9px] font-bold leading-tight text-white shadow-sm">
               Pemrograman Web dengan Next.js
             </div>
+            
           </div>
 
           <div className="mt-2 space-y-1 text-[11px] text-slate-500">
+            <h3 className="mt-3 text-sm font-bold text-slate-900">
+            Pemrograman Web dengan Next.js
+          </h3>
             <p className="truncate">Penulis: Andi Prasetyo</p>
             <p className="truncate">ISBN: 978-602-1234</p>
             <div className="mt-2.5">
