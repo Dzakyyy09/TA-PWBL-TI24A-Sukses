@@ -118,8 +118,10 @@ export default function page() {
               <th className="whitespace-nowrap px-4 py-3.5">STATUS</th>
               <th className="whitespace-nowrap px-4 py-3.5 text-right">AKSI</th>
             </tr>
+          </thead>
 
-              <tr className="hover:bg-slate-50/70">
+          <tbody className="divide-y divide-slate-100 text-sm">
+            <tr className="hover:bg-slate-50/70">
                 <td className="whitespace-nowrap px-4 py-3.5 font-mono text-xs text-slate-500">
                   PJM-2026-0482
                 </td>
@@ -159,14 +161,17 @@ export default function page() {
                 </td>
                 
               </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100 text-sm" />
-          </table>
+          </tbody>
+        </table>
+      </div>
+
+              
+       
         </div>
         
       </div>
         
-      </div>
+      
       
       
       
