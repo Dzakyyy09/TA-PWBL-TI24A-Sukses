@@ -92,6 +92,15 @@ export default function Page() {
             <p className="mt-1 text-xs text-slate-500">Sedang Meminjam Buku</p>
             <p className="mt-1 text-xs text-slate-400">Aktif bertransaksi</p>
           </div>
+          <div className="rounded-xl border border-slate-200 bg-white p-5">
+            <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
+              <span className="h-2.5 w-2.5 rounded-full bg-rose-500" />
+              <span>Kartu Kedaluwarsa / Jatuh Tempo</span>
+            </div>
+            <p className="mt-3 text-3xl font-bold text-slate-900">12</p>
+            <p className="mt-1 text-xs text-slate-500">Kartu Habis Masa Berlaku</p>
+            <p className="mt-1 text-xs text-slate-400">Perlu perpanjangan</p>
+          </div>
         </div>
         
         
