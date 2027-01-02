@@ -231,6 +231,13 @@ export default function Page() {
           >
             2
           </button>
+
+          <button
+            type="button"
+            className="border-l border-slate-200 px-3 py-1.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+          >
+            3
+          </button>
         </div>
       </div>
     </div>
