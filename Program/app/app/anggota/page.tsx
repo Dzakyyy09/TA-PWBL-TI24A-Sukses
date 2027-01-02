@@ -37,6 +37,12 @@ export default function page() {
           >
             Nonaktif (20)
           </button>
+          <button
+            type="button"
+            className="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer"
+          >
+            Suspended (15)
+          </button>
         </div>
         </div>
       </div>
