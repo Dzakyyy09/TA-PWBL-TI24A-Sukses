@@ -13,6 +13,8 @@ export default function LoginPage() {
         <p className="mt-1 text-sm leading-relaxed text-slate-600">
           Silakan masukkan kredensial pustakawan atau admin untuk mengakses dasbor.
         </p>
+
+        <form className="mt-5 space-y-4"></form>
       </div>
     </div>
   )
