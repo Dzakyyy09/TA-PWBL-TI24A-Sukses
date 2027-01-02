@@ -218,12 +218,15 @@ export default function Page() {
         >
           Sebelumnya
         </button>
-        <button
-          type="button"
-          className="rounded-lg bg-blue-600 px-3 py-1.5 font-semibold text-white"
-        >
-          1
-        </button>
+        <div className="inline-flex overflow-hidden rounded-lg border border-slate-200 bg-white">
+          <button
+            type="button"
+            className="bg-blue-600 px-3 py-1.5 text-sm font-semibold text-white"
+          >
+            1
+          </button>
+          
+        </div>
       </div>
     </div>
   );
