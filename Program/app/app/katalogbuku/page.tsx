@@ -32,6 +32,8 @@ export default function Page() {
       <div className="mt-6 flex flex-col gap-3 xl:flex-row xl:flex-wrap xl:items-center">
         <input
           type="text"
+          value={searchQuery}
+          onChange={(e) => handleSearchChange(e.target.value)}
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
         />
