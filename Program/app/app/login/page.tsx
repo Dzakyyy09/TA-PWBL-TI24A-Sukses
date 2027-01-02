@@ -14,7 +14,19 @@ export default function LoginPage() {
           Silakan masukkan kredensial pustakawan atau admin untuk mengakses dasbor.
         </p>
 
-        <form className="mt-5 space-y-4"></form>
+        <form className="mt-5 space-y-4">
+          <div>
+            <label htmlFor="username" className="block text-sm font-medium text-slate-700">
+              Username
+            </label>
+            <input
+              id="username"
+              type="text"
+              placeholder="Masukkan username"
+              className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition-colors focus:border-blue-600"
+            />
+          </div>
+        </form>
       </div>
     </div>
   )
