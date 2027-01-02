@@ -26,6 +26,18 @@ export default function LoginPage() {
               className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition-colors focus:border-blue-600"
             />
           </div>
+
+          <div>
+            <label htmlFor="password" className="block text-sm font-medium text-slate-700">
+              Kata Sandi
+            </label>
+            <input
+              id="password"
+              type="password"
+              placeholder="••••••••"
+              className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition-colors focus:border-blue-600"
+            />
+          </div>
         </form>
       </div>
     </div>
