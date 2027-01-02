@@ -89,7 +89,8 @@ export default function Page() {
           <option value="dipinjam">Dipinjam Semua</option>
         </select>
       </div>
-      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+      <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 p-4 sm:p-6">
+  <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
           <div className="flex h-36 items-center justify-center rounded-lg bg-emerald-100 p-4">
             <div className="flex h-28 w-20 flex-col justify-end rounded-md bg-emerald-800 p-2 text-[9px] font-bold leading-tight text-white shadow-sm">
@@ -166,6 +167,8 @@ export default function Page() {
           </div>
         </article>
       </div>
+</div>
+      
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
         <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
         <div className="flex flex-wrap items-center gap-1.5"></div>
