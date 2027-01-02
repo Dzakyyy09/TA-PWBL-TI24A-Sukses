@@ -83,7 +83,17 @@ export default function Page() {
             <p className="mt-1 text-xs text-slate-500">Status Aktif</p>
             <p className="mt-1 text-xs text-slate-400">95.5% dari total</p>
           </div>
+          <div className="rounded-xl border border-slate-200 bg-white p-5">
+            <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
+              <span className="h-2.5 w-2.5 rounded-full bg-amber-500" />
+              <span>Peminjam Aktif</span>
+            </div>
+            <p className="mt-3 text-3xl font-bold text-slate-900">186</p>
+            <p className="mt-1 text-xs text-slate-500">Sedang Meminjam Buku</p>
+            <p className="mt-1 text-xs text-slate-400">Aktif bertransaksi</p>
+          </div>
         </div>
+        
         
         </div>
         <div className="overflow-x-auto rounded-lg border border-slate-200">
