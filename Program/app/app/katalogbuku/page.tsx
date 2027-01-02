@@ -2,8 +2,20 @@
 
 import React, { useState } from "react";
 const books = [
-  { id: 1, title: "Next.js", author: "Tim", category: "Teknologi", isbn: "978-000-001" },
-  { id: 2, title: "Database Basics", author: "Tim", category: "Teknologi", isbn: "978-000-002" },
+  {
+    id: 1,
+    title: "Next.js",
+    author: "Tim",
+    category: "Teknologi",
+    isbn: "978-000-001",
+  },
+  {
+    id: 2,
+    title: "Database Basics",
+    author: "Tim",
+    category: "Teknologi",
+    isbn: "978-000-002",
+  },
 ];
 export default function Page() {
   const [isTambahOpen, setIsTambahOpen] = useState(false);
@@ -12,8 +24,16 @@ export default function Page() {
     setSearchQuery(value);
   };
   const getVisibleBooks = () => {
-    return books;
+    const query = searchQuery.trim().toLowerCase();
+    if (!query) return books;
+
+    return books.filter((book) =>
+      [book.title, book.author, book.category, book.isbn].some((field) =>
+        field.toLowerCase().includes(query),
+      ),
+    );
   };
+
   return (
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
