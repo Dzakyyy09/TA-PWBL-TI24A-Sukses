@@ -139,6 +139,28 @@ export default function page() {
               </tr>
             </tbody>
           </table>
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <p className="text-xs text-slate-500">
+            Menampilkan <span className="font-medium text-slate-700">1–3</span> dari{' '}
+            <span className="font-medium text-slate-700">420</span> anggota
+          </p>
+
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled
+              className="px-3 py-1.5 text-xs font-medium text-slate-400 bg-white border border-slate-200 rounded-lg cursor-not-allowed"
+            >
+              Sebelumnya
+            </button>
+            <button
+              type="button"
+              className="px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-200 rounded-lg hover:bg-slate-50 cursor-pointer"
+            >
+              Berikutnya
+            </button>
+          </div>
+        </div>
           
         </div>
       </div>
