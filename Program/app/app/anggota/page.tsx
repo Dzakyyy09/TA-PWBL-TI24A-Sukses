@@ -85,6 +85,32 @@ export default function page() {
                   </button>
                 </td>
               </tr>
+              <tr className="hover:bg-slate-50 transition-colors">
+                <td className="px-4 py-3">
+                  <div className="font-medium text-slate-900">Siti Aminah</div>
+                  <div className="text-xs text-slate-500">NIM: 24313002</div>
+                </td>
+                <td className="px-4 py-3 font-mono text-xs text-slate-700">
+                  LIB-2026-002
+                </td>
+                <td className="px-4 py-3">
+                  <div className="text-slate-700">siti@email.com</div>
+                  <div className="text-xs text-slate-500">0813-9876-5432</div>
+                </td>
+                <td className="px-4 py-3">
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600">
+                    Nonaktif
+                  </span>
+                </td>
+                <td className="px-4 py-3 text-right">
+                  <button
+                    type="button"
+                    className="text-blue-600 hover:text-blue-800 text-xs font-medium cursor-pointer"
+                  >
+                    Detail
+                  </button>
+                </td>
+              </tr>
             </tbody>
           </table>
           
