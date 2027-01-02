@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 
 export default function LoginPage() {
   return (
@@ -44,6 +45,9 @@ export default function LoginPage() {
               <input type="checkbox" className="rounded border-slate-300" />
               <span>Ingat saya</span>
             </label>
+            <Link href="/" className="font-medium text-blue-600 hover:underline">
+              Kembali ke Beranda
+            </Link>
           </div>
         </form>
       </div>
