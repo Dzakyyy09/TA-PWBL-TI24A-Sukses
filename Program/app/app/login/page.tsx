@@ -12,7 +12,7 @@ export default function LoginPage() {
           Masuk ke Panel Kontrol
         </h1>
         <p className="mt-1 text-sm leading-relaxed text-slate-600">
-          Silakan masukkan kredensial pustakawan atau admin untuk mengakses dasbor.
+          Silakan masukkan Username dan Password.
         </p>
 
         <form className="mt-5 space-y-4">
@@ -49,6 +49,13 @@ export default function LoginPage() {
               Kembali ke Beranda
             </Link>
           </div>
+
+          <button
+            type="submit"
+            className="w-full rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700"
+          >
+            Login
+          </button>
         </form>
       </div>
     </div>
