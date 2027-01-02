@@ -62,16 +62,16 @@ export default function Page() {
             <option value="NamaAZ">Urutkan: Nama (A-Z)</option>
           </select>
           <select
-            aria-label="Urutkan anggota"
-            defaultValue="Terbaru"
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-slate-700 cursor-pointer"
+            aria-label="Tingkat atau Kelas"
+            defaultValue="Semua"
+            className="appearance-none rounded-lg border border-slate-200 bg-white py-2 pl-9 pr-8 text-xs font-medium text-slate-700 cursor-pointer"
           >
-            <option value="Terbaru">Urutkan: Terbaru</option>
-            <option value="Terlama">Urutkan: Terlama</option>
-            <option value="NamaAZ">Urutkan: Nama (A-Z)</option>
+            <option value="Semua">Tingkat/Kelas: Semua</option>
+            <option value="X">Tingkat/Kelas: X</option>
+            <option value="XI">Tingkat/Kelas: XI</option>
+            <option value="XII">Tingkat/Kelas: XII</option>
           </select>
         </section>
-        
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-xl border border-slate-200 bg-white p-5">
