@@ -43,7 +43,25 @@ export default function page() {
           >
             Suspended (15)
           </button>
+          
         </div>
+
+        </div>
+        <div className="overflow-x-auto rounded-lg border border-slate-200">
+          <table className="w-full text-left text-sm text-slate-600">
+            <thead className="bg-slate-50 text-xs font-semibold uppercase text-slate-500 border-b border-slate-200">
+              <tr>
+                <th className="px-4 py-3">Anggota</th>
+                <th className="px-4 py-3">No. Kartu</th>
+                <th className="px-4 py-3">Kontak</th>
+                <th className="px-4 py-3">Status</th>
+                <th className="px-4 py-3 text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200 bg-white">
+              {/* Baris data anggota nanti ditaruh di sini */}
+            </tbody>
+          </table>
         </div>
       </div>
     
