@@ -30,11 +30,14 @@ export default function Page() {
     return books.filter((book) =>
       [book.title, book.author, book.category, book.isbn].some((field) =>
         field.toLowerCase().includes(query),
+      
       ),
     );
   };
-
+  const visibleBooks = getVisibleBooks();
   return (
+      
+
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
         <div>
@@ -54,6 +57,7 @@ export default function Page() {
         </button>
       </div>
 
+      
       <div className="mt-6 flex flex-col gap-3 xl:flex-row xl:flex-wrap xl:items-center">
         <input
           type="text"
@@ -62,6 +66,17 @@ export default function Page() {
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
         />
+        </div>
+        <div className="mt-6 rounded-2xl border-2 border-slate-200 bg-slate-50/70 p-4 sm:p-6">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {visibleBooks.length === 0 && (
+            <p className="col-span-full text-sm text-slate-500">
+              Buku tidak ditemukan.
+            </p>
+          )}
+        </div>
+      
+    
 
         <div className="flex flex-wrap gap-2">
           <button
