@@ -67,20 +67,8 @@ export default function Page() {
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
         />
-        <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
-        {visibleBooks.length === 0 ? (
-          <div className="flex min-h-48 items-center justify-center">
-            <p className="text-sm text-slate-500">Buku tidak ditemukan.</p>
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-2.5">
-            
-          </div>
-        )}
-      </div>
+        
       
-    
-
         <div className="flex flex-wrap gap-2">
           <button
             type="button"
@@ -137,6 +125,18 @@ export default function Page() {
           <option value="tersedia">Tersedia</option>
           <option value="dipinjam">Dipinjam Semua</option>
         </select>
+      </div>
+
+      <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
+        {visibleBooks.length === 0 ? (
+          <div className="flex min-h-48 items-center justify-center">
+            <p className="text-sm text-slate-500">Buku tidak ditemukan.</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-2.5">
+            
+          </div>
+        )}
       </div>
       
       <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
