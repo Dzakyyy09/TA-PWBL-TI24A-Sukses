@@ -102,6 +102,17 @@ export default function Page() {
             <p className="mt-1 text-xs text-slate-400">Perlu perpanjangan</p>
           </div>
         </div>
+        <section className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+          <div className="border-b border-slate-200 bg-white px-4 py-3.5">
+            <h2 className="text-sm font-semibold text-slate-900">
+              Data Anggota Perpustakaan
+            </h2>
+          </div>
+
+          <table className="w-full text-left text-sm text-slate-600">
+            {/* ... thead & tbody ... */}
+          </table>
+        </section>
         
         
         </div>
