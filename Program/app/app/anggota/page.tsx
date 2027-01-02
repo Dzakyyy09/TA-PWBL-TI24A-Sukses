@@ -52,14 +52,6 @@ export default function Page() {
           </div>
         </section>
 
-        <section
-          id="kpi-section"
-          className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
-        >
-          {/* KPI cards masuk di commit berikutnya */}
-        </section>
-    
-  
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-xl border border-slate-200 bg-white p-5">
             <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
@@ -82,7 +74,17 @@ export default function Page() {
             <p className="mt-1 text-xs text-slate-500">Total Anggota Terdaftar</p>
             <p className="mt-1 text-xs text-slate-400">+24 siswa baru bulan ini</p>
           </div>
+          <div className="rounded-xl border border-slate-200 bg-white p-5">
+            <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-600" />
+              <span>Anggota Aktif</span>
+            </div>
+            <p className="mt-3 text-3xl font-bold text-slate-900">1,192</p>
+            <p className="mt-1 text-xs text-slate-500">Status Aktif</p>
+            <p className="mt-1 text-xs text-slate-400">95.5% dari total</p>
+          </div>
         </div>
+        
         </div>
         <div className="overflow-x-auto rounded-lg border border-slate-200">
           <table className="w-full text-left text-sm text-slate-600">
