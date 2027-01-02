@@ -36,6 +36,7 @@ export default function Page() {
   };
   const visibleBooks = getVisibleBooks();
   return (
+    
       
 
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
@@ -66,15 +67,17 @@ export default function Page() {
           placeholder="Cari judul, penulis, kategori, atau ISBN..."
           className="w-full rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 shadow-sm outline-none focus:border-blue-500 xl:w-72"
         />
-        </div>
-        <div className="mt-6 rounded-2xl border-2 border-slate-200 bg-slate-50/70 p-4 sm:p-6">
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {visibleBooks.length === 0 && (
-            <p className="col-span-full text-sm text-slate-500">
-              Buku tidak ditemukan.
-            </p>
-          )}
-        </div>
+        <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
+        {visibleBooks.length === 0 ? (
+          <div className="flex min-h-48 items-center justify-center">
+            <p className="text-sm text-slate-500">Buku tidak ditemukan.</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-2.5">
+            
+          </div>
+        )}
+      </div>
       
     
 
@@ -135,6 +138,7 @@ export default function Page() {
           <option value="dipinjam">Dipinjam Semua</option>
         </select>
       </div>
+      
       <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-2.5">
           <article className="rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm">
