@@ -4,6 +4,7 @@ import React, { useState } from "react";
 
 export default function Page() {
   const [isTambahOpen, setIsTambahOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
 
   return (
     <div className="min-h-screen overflow-x-clip bg-slate-50 p-4 text-slate-900 sm:p-6">
