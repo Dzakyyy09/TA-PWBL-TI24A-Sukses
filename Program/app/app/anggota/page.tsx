@@ -59,9 +59,35 @@ export default function page() {
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 bg-white">
-              {/* Baris data anggota nanti ditaruh di sini */}
+              <tr className="hover:bg-slate-50 transition-colors">
+                <td className="px-4 py-3">
+                  <div className="font-medium text-slate-900">Budi Santoso</div>
+                  <div className="text-xs text-slate-500">NIM: 24313001</div>
+                </td>
+                <td className="px-4 py-3 font-mono text-xs text-slate-700">
+                  LIB-2026-001
+                </td>
+                <td className="px-4 py-3">
+                  <div className="text-slate-700">budi@email.com</div>
+                  <div className="text-xs text-slate-500">0812-3456-7890</div>
+                </td>
+                <td className="px-4 py-3">
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-700">
+                    Aktif
+                  </span>
+                </td>
+                <td className="px-4 py-3 text-right">
+                  <button
+                    type="button"
+                    className="text-blue-600 hover:text-blue-800 text-xs font-medium cursor-pointer"
+                  >
+                    Detail
+                  </button>
+                </td>
+              </tr>
             </tbody>
           </table>
+          
         </div>
       </div>
     
