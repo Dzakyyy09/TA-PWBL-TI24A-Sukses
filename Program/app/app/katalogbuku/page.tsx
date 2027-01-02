@@ -211,12 +211,6 @@ export default function Page() {
           </div>
         )}
       </div>
-      
-      <div className="mt-6 w-full rounded-2xl border-2 border-slate-200 bg-slate-50/70 px-2.5 pt-2 pb-4 sm:px-3 sm:pt-2.5 sm:pb-5">
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-2.5">
-          
-        </div>
-      </div>
 
       <div className="mt-auto flex flex-col gap-3 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
         <p className="text-slate-500">Menampilkan 1 - 10 dari 420 buku</p>
