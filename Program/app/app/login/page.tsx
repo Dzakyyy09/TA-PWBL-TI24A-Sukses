@@ -1,0 +1,19 @@
+import React from 'react'
+
+export default function LoginPage() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-slate-100 p-6">
+      <div className="w-full max-w-md rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div className="text-xs font-semibold uppercase tracking-wide text-blue-600">
+          Perpustakaan Web
+        </div>
+        <h1 className="mt-1 text-xl font-bold tracking-tight text-slate-900">
+          Masuk ke Panel Kontrol
+        </h1>
+        <p className="mt-1 text-sm leading-relaxed text-slate-600">
+          Silakan masukkan kredensial pustakawan atau admin untuk mengakses dasbor.
+        </p>
+      </div>
+    </div>
+  )
+}
